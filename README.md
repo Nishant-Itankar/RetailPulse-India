@@ -25,7 +25,7 @@ Analyze Indian retail sales data to identify key sales and profit drivers across
 RetailPulse-India/
 ├── README.md
 ├── RetailPulse_India.ipynb
-├── RetailPulse India.pbix
+├── RetailPulse%20India.pbix
 └── Screenshots/
     ├── overview.png
     ├── product_analysis.png
@@ -126,13 +126,13 @@ The report is organized into three analytical pages.
 The following previews are stored in the `Screenshots/` folder. If your local screenshot filenames differ, rename the files or update these paths.
 
 ### Executive Overview
-![RetailPulse Executive Overview](Screenshots/overview.png)
+![RetailPulse Executive Overview](Screenshots/Executive%20Overview.png)
 
 ### Product & Customer Analysis
-![RetailPulse Product Analysis](Screenshots/product_analysis.png)
+![RetailPulse Product Analysis](Screenshots/Product%20%26%20Customer%20Performance.png)
 
 ### Regional, Pricing & Operations
-![RetailPulse Regional Analysis](Screenshots/regional_analysis.png)
+![RetailPulse Regional Analysis](Screenshots/Regional%2C%20Pricing%20%26%20Operations.png)
 
 ## Core DAX Measures
 
